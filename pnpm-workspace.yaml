@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+
+# The Vite version the bug was found and tested with. Astro's own range would pick a newer one.
+overrides:
+  vite: 8.3.5
